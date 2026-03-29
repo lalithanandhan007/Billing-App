@@ -1,0 +1,14 @@
+D:\BillingProjects\VegetableShopBilling\bin\Debug\net8.0-windows\VegetableShopBilling.exe
+D:\BillingProjects\VegetableShopBilling\bin\Debug\net8.0-windows\VegetableShopBilling.deps.json
+D:\BillingProjects\VegetableShopBilling\bin\Debug\net8.0-windows\VegetableShopBilling.runtimeconfig.json
+D:\BillingProjects\VegetableShopBilling\bin\Debug\net8.0-windows\VegetableShopBilling.dll
+D:\BillingProjects\VegetableShopBilling\bin\Debug\net8.0-windows\VegetableShopBilling.pdb
+D:\BillingProjects\VegetableShopBilling\obj\Debug\net8.0-windows\VegetableShopBilling.GeneratedMSBuildEditorConfig.editorconfig
+D:\BillingProjects\VegetableShopBilling\obj\Debug\net8.0-windows\VegetableShopBilling.AssemblyInfoInputs.cache
+D:\BillingProjects\VegetableShopBilling\obj\Debug\net8.0-windows\VegetableShopBilling.AssemblyInfo.cs
+D:\BillingProjects\VegetableShopBilling\obj\Debug\net8.0-windows\VegetableShopBilling.csproj.CoreCompileInputs.cache
+D:\BillingProjects\VegetableShopBilling\obj\Debug\net8.0-windows\VegetableShopBilling.dll
+D:\BillingProjects\VegetableShopBilling\obj\Debug\net8.0-windows\refint\VegetableShopBilling.dll
+D:\BillingProjects\VegetableShopBilling\obj\Debug\net8.0-windows\VegetableShopBilling.pdb
+D:\BillingProjects\VegetableShopBilling\obj\Debug\net8.0-windows\VegetableShopBilling.genruntimeconfig.cache
+D:\BillingProjects\VegetableShopBilling\obj\Debug\net8.0-windows\ref\VegetableShopBilling.dll
